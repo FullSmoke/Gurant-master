@@ -1,0 +1,12 @@
+{
+  "name": "garant-master",
+  "version": "1.0.0",
+  "description": "Гарант Мастер — сайт-веб-приложение и Telegram-бот автосервиса",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "reset": "node -e \"require('fs').rmSync('data/garant.db',{force:true});console.log('База удалена, при запуске создастся заново')\""
+  }
+}
